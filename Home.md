@@ -4,24 +4,24 @@ Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
 The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analyzed using lighter and more accessible methods, for example by streaming the motion while using a web camera of a mobile phone or other portable device and visualize the results of the movement to the same device just right after finishing the exercise.
 
-## How the app works
+## How the Web App works
 
-In this project, we focused on one body movement, which is to stream of a movement of a single foot squat in a structured way. The instructions for the exercise are offered at the info page of the app. <br>
+In this project, we focused on one body movement, which is to stream of a movement of a single foot squat in a structured way. The instructions for the exercise are offered at the info page of the App. <br>
 
-After streaming the exercise of one or a few single foot squats, the app asks the name of the person to be examined and analyzes the coordinates of the knee angle, which are captured during the stream, and generated and calculated from the squat(s) by the app. <br>
+After streaming the exercise of one or a few single foot squats, the App asks the name of the person to be examined and analyzes the coordinates of the knee angle, which are captured during the stream, and generated and calculated from the squat(s) by the App. <br>
 
-After streaming the exercise, the user receives visual feedback from the app in a form of a graph and a data table. The app stores the data in a database and the data can be downloaded as a CSV file for a further use.<br>
+After streaming the exercise, the user receives visual feedback from the App in a form of a graph and a data table. The App stores the data in a database and the data can be downloaded as a CSV file for a further use.<br>
 
-The app is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
+The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
 
 ## Technical details
 
-Based on previous testing, Google's MediaPipe framework, and specially it's ML solution MediaPipe Pose, was selected as a base of our app. <br>
+Based on previous testing, Google's MediaPipe framework, and specially it's ML solution MediaPipe Pose, was selected as a base of our App. <br>
 
 > <https://google.github.io/mediapipe/> <br>
 > <https://google.github.io/mediapipe/solutions/pose.html> <br>
 
-For more accessible use of MediaPipe,  we created a React Web app. <br>
+For more accessible use of MediaPipe,  we created a React Web App. <br>
 
 > <https://reactjs.org/><br>
 
