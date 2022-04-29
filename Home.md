@@ -1,6 +1,6 @@
 Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
-## The project objectives
+## Project objectives
 
 The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analyzed using lighter and more accessible methods, for example by streaming the motion while using a web camera of a mobile phone or other portable device and visualize the results of the movement to the same device just right after finishing the exercise.
 
@@ -35,7 +35,7 @@ The database is in mongoDB. <br>
 
 > <https://www.mongodb.com/><br>
 
-## About the team and the reference environment
+## Team and the reference environment
 
 The team was formed by four bachelor students of the study field of the Information and Communication Technology at the Metropolia University of Applied Sciences. The project was carried out as an Innovation Project, which is an obligatory course in the study curricula. The project was executed as a request by the Higher Education Network of Remote and Virtual Technologies in Rehabilitation referred in Finnish as “Virtuaalikuntoutusverkosto”.
 
