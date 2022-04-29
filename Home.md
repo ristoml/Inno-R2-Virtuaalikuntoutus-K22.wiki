@@ -1,14 +1,19 @@
 Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
-## The project objectives
+## The project objectives¨
+
 The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analyzed with lighter methods, for example by streaming the motion while using a web camera of a mobile phone or other portable device and visualize the results of the movement to the same device just right after finishing the exercise.
 
 ## How the app works
+
 In this project, we focused on one body movement, which is to stream of a movement of a single foot squat in a structured way. After streaming the carrying out of one or a few squats, the app asks the name person to be examined and analyzes the coordinates of the knee angle, which are captured during the stream by the app and generated from the squat. <br>
+
 After streaming the exercise, the user receives visual feedback from the app in a form of a graph and a data table. The app stores the data in a database and the data can be downloaded as a CSV file.<br>
+
 The app is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
 
 ## Technical details
+
 Based on previous testing, Google's MediaPipe framework, and specially it's ML solution MediaPipe Pose, was selected as a base of our app. <br>
 
 > <https://google.github.io/mediapipe/> <br>
