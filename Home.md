@@ -6,7 +6,7 @@ The aim of this project was to explore whether, instead of a large motion labora
 
 ## How the Web App works
 
-In this project, we focused on one body movement, which is to stream of a movement of a single foot squat in a structured way. The instructions for the exercise are offered at the info page of the App. <br>
+In this project, we focused on one body movement, which is to stream of a movement of a single foot squat in a structured way. The instructions for the exercise are offered at the Info page of the App. <br>
 
 After streaming the exercise of one or a few single foot squats, the App asks the name of the person to be examined and analyzes the coordinates of the knee angle, which are captured during the stream, and generated and calculated from the squat(s) by the App. <br>
 
