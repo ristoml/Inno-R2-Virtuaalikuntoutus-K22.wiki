@@ -14,7 +14,7 @@ After streaming the exercise, the user receives visual feedback from the App in 
 
 The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
 
-## Technical details
+## Technical References
 
 Based on previous testing, Google's MediaPipe framework, and specially it's ML solution MediaPipe Pose, was selected as a base of our App. <br>
 
