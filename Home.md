@@ -2,7 +2,7 @@ Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
 ## The project objectives¨
 
-The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analyzed with lighter methods, for example by streaming the motion while using a web camera of a mobile phone or other portable device and visualize the results of the movement to the same device just right after finishing the exercise.
+The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analyzed using lighter methods, for example by streaming the motion while using a web camera of a mobile phone or other portable device and visualize the results of the movement to the same device just right after finishing the exercise.
 
 ## How the app works
 
