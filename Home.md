@@ -38,6 +38,7 @@ The database is in mongoDB. <br>
 ## About the team and the reference environment
 
 The team was formed by four bachelor students of the study field of the Information and Communication Technology at the Metropolia University of Applied Sciences. The project was carried out as an Innovation Project, which is an obligatory course in the study curricula. The project was executed as a request by the Higher Education Network of Remote and Virtual Technologies in Rehabilitation referred in Finnish as “Virtuaalikuntoutusverkosto”.
+
 More information about the network: <br>
 
 > <https://projects.tuni.fi/virtuaalikuntoutusverkosto/in-english/>
