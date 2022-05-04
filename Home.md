@@ -19,7 +19,7 @@ This data can also be exported in CSV-format to external programs for further an
 
 The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
 
-More detailed information on how the application works can be found on the sub-pages of this wiki.
+More detailed information on how this application works can be found on the sub-pages of this wiki.
 
 ## Technical References
 
