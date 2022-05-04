@@ -13,7 +13,7 @@ However, this application is not of a medical grade.
 The application captures motion data from the devices video feed using Google's Mediapipe-framework.<br> 
 On this captured data - which is mainly coordinates - a formula is used to calculate the test subject's knee angle.<br>
 From this processed data a visual representation is created and displayed to user.<br>
-There is an option to save the performed squat exercises with the test subjects name into a database.<br> 
+There is an option to save the performed squat exercises with the test subject's name into a database.<br> 
 This data can also be exported in CSV-format to external programs for further analysing.<br>
 
 The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
