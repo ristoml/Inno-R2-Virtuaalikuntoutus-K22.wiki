@@ -2,17 +2,21 @@ Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
 ## Project objectives
 
-The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analysed using lighter and more accessible methods. More specifically, we we're asked to create an application using Googles Mediapipe, which analyses a test subjects performance of a single leg squat and stores the recorded information into a database. 
-Single leg squat is used to evaluate the strength of test subjects leg and core muscles, and general body control. Instructions on how to perform this exercise can be found online. 
+The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analysed using lighter and more accessible methods. More specifically, we we're asked to create an application using Googles Mediapipe, which analyses a test subject's performance of a single leg squat and stores the recorded information into a database.
+
+Single leg squat is used to evaluate the strength of test subject's leg and core muscles, and general body control. Instructions on how to perform this exercise can be found online.
+
 However, this application is not of a medical grade.
 
 ## How the Web App works
 
-The application captures motion data from the devices video feed using Googles Mediapipe-framework.<br> 
-On this captured data - which is mainly coordinates - a formula is used to calculate the test subjects knee angle.<br>
+The application captures motion data from the devices video feed using Google's Mediapipe-framework.<br> 
+On this captured data - which is mainly coordinates - a formula is used to calculate the test subject's knee angle.<br>
 From this processed data a visual representation is created and displayed to user.<br>
-There is an option to save the performed squat exercises with the test subjects name into a database.<<br> 
+There is an option to save the performed squat exercises with the test subjects name into a database.<br> 
 This data can also be exported in CSV-format to external programs for further analysing.<br>
+
+More detailed information on how the application works can be found on the sub-pages of this wiki.
 
 The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
 
