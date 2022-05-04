@@ -2,15 +2,17 @@ Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
 ## Project objectives
 
-The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analyzed using lighter and more accessible methods, for example by streaming the motion while using a web camera of a mobile phone or other portable device and visualize the results of the movement to the same device just right after finishing the exercise.
+The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analysed using lighter and more accessible methods. More specifically, we we're asked to create an application using Googles Mediapipe, which analyses a test subjects performance of a single leg squat and stores the recorded information into a database. 
+Single leg squat is used to evaluate the strength of test subjects leg and core muscles, and general body control. Instructions on how to perform this exercise can be found online. 
+However, this application is not of a medical grade.
 
 ## How the Web App works
 
-In this project, we focused on one body movement, which is to stream of a movement of a single foot squat in a structured way. The instructions for the exercise are offered at the Info page of the App. <br>
-
-After streaming the exercise of one or a few single foot squats, the App asks the name of the person to be examined and analyzes the coordinates of the knee angle, which are captured during the stream, and generated and calculated from the squat(s) by the App. <br>
-
-After streaming the exercise, the user receives visual feedback from the App in a form of a graph and a data table. The App stores the data in a database and the data can be downloaded as a CSV file for a further use.<br>
+The application captures motion data from the devices video feed using Googles Mediapipe-framework. 
+On this captured data - which is mainly coordinates - a formula is used to calculate the test subjects knee angle. 
+From this processed data a visual representation is created and displayed to user. 
+There is an option to save the performed squat exercises with the test subjects name into a database. 
+This data can also be exported in CSV-format to external programs for further analysing.
 
 The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
 
