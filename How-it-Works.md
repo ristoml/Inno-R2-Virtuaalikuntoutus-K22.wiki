@@ -34,7 +34,7 @@ Info page is used to display information for the user about how to use the app e
 
 # Data and API
 
-This diagram represents the capture of the motion data and how it is passed along inside the application. It also includes the information of how and where the application interacts with the API.
+Following diagram represents the capture of the motion data and how it is passed along the various components. It also includes the information of how and where the application interacts with the API.
 
 ![image](https://user-images.githubusercontent.com/48945145/166679994-9e984e83-7a80-4cbf-8956-fecadaa3bb95.png)
 
