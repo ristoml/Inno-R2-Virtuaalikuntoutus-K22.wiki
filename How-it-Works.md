@@ -29,6 +29,8 @@ Home page alternates between two views using conditional rendering. By default i
 
 ![UIComponents](https://user-images.githubusercontent.com/98756983/166668468-5d164ec4-94e2-43bd-ae78-72ee1e6409f1.png)
 
+![DataPanel](https://user-images.githubusercontent.com/98756983/166818202-b7346611-b24b-451d-80b9-6f458d4644b4.png)
+
 ### Info
 Info page is used to display information for the user about how to use the app effectively.
 
