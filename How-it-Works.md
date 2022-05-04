@@ -33,7 +33,7 @@ Home page alternates between two views using conditional rendering. By default i
 Info page is used to display information for the user about how to use the app effectively.
 
 # Data
-![image](https://user-images.githubusercontent.com/98756983/166674517-b17b7a4b-e464-48ab-bf84-4e5a01f8bc8b.png)
+![image](https://user-images.githubusercontent.com/48945145/166679994-9e984e83-7a80-4cbf-8956-fecadaa3bb95.png)
 
 
 
