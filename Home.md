@@ -2,11 +2,12 @@ Welcome to the Inno-R2-Virtuaalikuntoutus-K22 wiki!
 
 ## Project objectives
 
-The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analysed using lighter and more accessible methods. More specifically, we we're asked to create an application using Google's Mediapipe, which analyses a test subject's performance of a single leg squat and stores the recorded information into a database.
+The aim of this project was to explore whether, instead of a large motion laboratory, a body movement could be analysed using lighter and more accessible methods. 
+More specifically, we we're asked to create an application using Google's Mediapipe, which analyses a test subject's performance of a single leg squat and stores the recorded information into a database.
 
 Single leg squat is used to evaluate the strength of test subject's leg and core muscles, and general body control. Instructions on how to perform this exercise can be found online.
 
-However, this application is not of a medical grade.
+This application is not of a medical grade.
 
 ## How the Web App works
 
