@@ -11,7 +11,7 @@ This application is not of a medical grade.
 
 ## How the Web App works
 
-The application captures motion data from the devices video feed using Google's Mediapipe-framework.<br> 
+The application captures motion data from the device's video feed using Google's Mediapipe-framework.<br> 
 On this captured data - which is mainly coordinates - a formula is used to calculate the test subject's knee angle.<br>
 From this processed data a visual representation is created and displayed to user.<br>
 There is an option to save the performed squat exercises with the test subject's name into a database.<br> 
