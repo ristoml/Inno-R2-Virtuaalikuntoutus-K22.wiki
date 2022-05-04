@@ -32,7 +32,10 @@ Home page alternates between two views using conditional rendering. By default i
 ### Info
 Info page is used to display information for the user about how to use the app effectively.
 
-# Data
+# Data and API
+
+Diagram representing the capturing of motion data and how it is passed around inside the application. Also includes the information how and where the application interacts with the API.
+
 ![image](https://user-images.githubusercontent.com/48945145/166679994-9e984e83-7a80-4cbf-8956-fecadaa3bb95.png)
 
 
