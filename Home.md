@@ -16,9 +16,9 @@ From this processed data a visual representation is created and displayed to use
 There is an option to save the performed squat exercises with the test subjects name into a database.<br> 
 This data can also be exported in CSV-format to external programs for further analysing.<br>
 
-More detailed information on how the application works can be found on the sub-pages of this wiki.
-
 The App is responsive, and can be used in different browsers, including a mobile phone and other mobile devices.
+
+More detailed information on how the application works can be found on the sub-pages of this wiki.
 
 ## Technical References
 
