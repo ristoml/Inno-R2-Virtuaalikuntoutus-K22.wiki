@@ -1,6 +1,6 @@
 # User Interface
 
-The goal was build a responsive app that would be usable by mobile devices. CSS flexbox was utilized to make the UI meet these demands.
+The goal was to build a responsive app that would be usable by mobile devices. CSS flexbox was utilized to make the UI meet these demands.
 
 ## Pages
 The app is made of two pages, home and info, and makes use of react router. Router makes it possible for the user to navigate between pages by using their paths in the browser address bar.
