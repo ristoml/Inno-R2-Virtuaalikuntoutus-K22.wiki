@@ -6,6 +6,7 @@
 
 # Development Ideas
 
+* Tests
 * Add DataPanel to react router
 * Authentication
 * Language translation
